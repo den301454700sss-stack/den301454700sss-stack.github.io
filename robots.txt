@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://den301454700sss-stack.github.io/cvety-v-potoke/sitemap-index.xml
+Sitemap: https://den301454700sss-stack.github.io/sitemap.xml
 Sitemap: https://den301454700sss-stack.github.io/cvety-v-potoke/sitemap.xml
 Sitemap: https://den301454700sss-stack.github.io/cvety-v-potoke/sitemap-images.xml
